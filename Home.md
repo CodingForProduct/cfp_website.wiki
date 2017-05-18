@@ -6,6 +6,6 @@ Coding Challenge
 
 Slack group
 
-Google Calender
+Google Calendar
 
 [List of learning resources](Learning-Resources)
