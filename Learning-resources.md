@@ -1,10 +1,9 @@
-
-#Learning resources
+# Learning resources
 
 ## HTML & CSS
 [Codecademy HTML & CSS](https://www.codecademy.com/learn/learn-html-css)
-[Learn Enough HTML](https://www.learnenough.com/html-tutorial)
-[Learn Enough CSS](https://www.learnenough.com/css-and-layout-tutorial)
+[Learn Enough HTML](https://www.learnenough.com/html-tutorial) you can read the book online for free
+[Learn Enough CSS](https://www.learnenough.com/css-and-layout-tutorial) you can read the book online for free
 
 ## Javascript 
 [Codecademy Javascript](https://www.codecademy.com/learn/learn-javascript)
