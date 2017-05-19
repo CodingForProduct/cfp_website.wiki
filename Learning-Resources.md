@@ -1,23 +1,23 @@
 # Learning resources
 
 ## HTML & CSS
-[Codecademy HTML & CSS](https://www.codecademy.com/learn/learn-html-css)
-[Learn Enough HTML](https://www.learnenough.com/html-tutorial) you can read the book online for free
-[Learn Enough CSS](https://www.learnenough.com/css-and-layout-tutorial) you can read the book online for free
+* [Codecademy HTML & CSS](https://www.codecademy.com/learn/learn-html-css)
+* [Learn Enough HTML](https://www.learnenough.com/html-tutorial) you can read the book online for free
+* [Learn Enough CSS](https://www.learnenough.com/css-and-layout-tutorial) you can read the book online for free
 
 ## Javascript 
-[Codecademy Javascript](https://www.codecademy.com/learn/learn-javascript)
+* [Codecademy Javascript](https://www.codecademy.com/learn/learn-javascript)
 
 ## Python
-[Codecademy Python](https://www.codecademy.com/learn/python)
+* [Codecademy Python](https://www.codecademy.com/learn/python)
 
 ## Ruby
-[Codecademy Ruby](https://www.codecademy.com/learn/ruby)
+* [Codecademy Ruby](https://www.codecademy.com/learn/ruby)
 
 ## Git 
-[Codecademy Git](https://www.codecademy.com/learn/learn-git)
-[Learn Enough Git](https://www.learnenough.com/git-tutorial) you can read the book online for free
+* [Codecademy Git](https://www.codecademy.com/learn/learn-git)
+* [Learn Enough Git](https://www.learnenough.com/git-tutorial) you can read the book online for free
 
 ## Commandline 
-[Codecademy Commandline](https://www.codecademy.com/learn/learn-the-command-line)
-[Learn Enough Command Line](https://www.learnenough.com/command-line-tutorial) you can read the book online for free
+* [Codecademy Commandline](https://www.codecademy.com/learn/learn-the-command-line)
+* [Learn Enough Command Line](https://www.learnenough.com/command-line-tutorial) you can read the book online for free
