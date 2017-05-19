@@ -17,6 +17,7 @@
 ## Git 
 * [Codecademy Git](https://www.codecademy.com/learn/learn-git)
 * [Learn Enough Git](https://www.learnenough.com/git-tutorial) you can read the book online for free
+* [Try Git](https://try.github.io/levels/1/challenges/1) online interactive tutorial
 
 ## Command line 
 * [Codecademy Command line](https://www.codecademy.com/learn/learn-the-command-line)
