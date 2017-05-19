@@ -4,7 +4,7 @@ Welcome to the Coding For Product wiki.
 
 * Application form (coming soon)
 
-* Coding Challenge (coming soon)
+* [Coding Challenge](/coding_exercise.md)
 
 * [Slack group](https://codingforproduct.slack.com/)
 
