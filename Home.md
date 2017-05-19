@@ -6,7 +6,7 @@ Welcome to the Coding For Product wiki.
 
 * Coding Challenge (coming soon)
 
-* Slack group
+* [Slack group](https://codingforproduct.slack.com/)
 
 * Google Calendar (coming soon)
 
