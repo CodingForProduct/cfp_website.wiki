@@ -1,13 +1,13 @@
 Welcome to the Coding For Product wiki.
 
-Q&A session: [slides], video
+* Q&A session: [video](https://vimeo.com/218082086) and [slides](/workshop_qa.pdf)
 
-Application form
+* Application form (coming soon)
 
-Coding Challenge
+* Coding Challenge (coming soon)
 
-Slack group
+* Slack group
 
-Google Calendar
+* Google Calendar (coming soon)
 
-[List of learning resources](Learning-Resources)
+* [List of learning resources](Learning-Resources)
