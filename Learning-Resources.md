@@ -18,6 +18,6 @@
 * [Codecademy Git](https://www.codecademy.com/learn/learn-git)
 * [Learn Enough Git](https://www.learnenough.com/git-tutorial) you can read the book online for free
 
-## Commandline 
-* [Codecademy Commandline](https://www.codecademy.com/learn/learn-the-command-line)
+## Command line 
+* [Codecademy Command line](https://www.codecademy.com/learn/learn-the-command-line)
 * [Learn Enough Command Line](https://www.learnenough.com/command-line-tutorial) you can read the book online for free
