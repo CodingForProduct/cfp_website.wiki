@@ -10,6 +10,8 @@
 
 ## Python
 * [Codecademy Python](https://www.codecademy.com/learn/python)
+* [Learn Python the Hard Way](https://learnpythonthehardway.org/)
+* [Python for Beginners](http://www.pythonforbeginners.com/)
 
 ## Ruby
 * [Codecademy Ruby](https://www.codecademy.com/learn/ruby)
