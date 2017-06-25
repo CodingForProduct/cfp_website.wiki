@@ -5,6 +5,7 @@
 * [Thrift Books](https://www.thriftbooks.com/browse/?b.search=python#b.oos) cheap older versions of technical books. "Learning Python" is under $4!
 * [ABE Books](https://www.abebooks.com/servlet/SearchResults?sts=t&an=&tn=learning+python&kn=&isbn=) more books (same book is $5 shipped)
 * [Curated Programming Resources](https://github.com/Michael0x2a/curated-programming-resources/blob/master/resources.md) dozens of high-quality online articles, including on Git
+* [free Lynda courses](https://www.lapl.org/collections-resources/articles-and-information/lyndacom) if you have a Los Angeles library card, you can get free access to thousands of high-quality online courses
 
 ## HTML & CSS
 * [Codecademy HTML & CSS](https://www.codecademy.com/learn/learn-html-css)
