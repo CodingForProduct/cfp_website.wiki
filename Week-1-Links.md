@@ -20,6 +20,7 @@
 
 + [article about increasing ridership](http://humantransit.org/2015/07/mega-explainer-the-ridership-recipe.html)
 
++ [Santa Monica Big Blue Bus API info, including demo realtime map, with source](http://gtfs.bigbluebus.com/)
 ---
 
 ## [Intro to Git workflows for group projects](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
