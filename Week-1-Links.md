@@ -77,8 +77,6 @@
 
 + https://guides.github.com/features/issues/
 
-+ https://help.github.com/articles/creating-and-editing-labels-for-issues-and-
-pull-requests/
++ [Creating and editing labels for issues and pull requests](https://help.github.com/articles/creating-and-editing-labels-for-issues-and-pull-requests/)
 
-+ https://help.github.com/articles/tracking-the-progress-of-your-work-with-
-project-boards/
++ [Tracking the progress of your work with project boards](https://help.github.com/articles/tracking-the-progress-of-your-work-with-project-boards/)
