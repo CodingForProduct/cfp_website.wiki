@@ -19,6 +19,7 @@
 * [Codecademy Python](https://www.codecademy.com/learn/python)
 * [Learn Python the Hard Way](https://learnpythonthehardway.org/)
 * [Python for Beginners](http://www.pythonforbeginners.com/)
+* [Anaconda](https://www.continuum.io/downloads) easier-to-use distribution of Python, usable on Windows-OSX-Linux
 
 ## Ruby
 * [Codecademy Ruby](https://www.codecademy.com/learn/ruby)
