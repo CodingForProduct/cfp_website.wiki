@@ -73,7 +73,7 @@
 
 ---
 
-## [Intro to Project Management Tools](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
+## [Intro to Project Management Tools (GitHub)](https://drive.google.com/drive/folders/0B7_O60DlbGBUXpSWjRBZGtvV3c)
 
 + https://guides.github.com/features/issues/
 
