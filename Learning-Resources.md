@@ -3,6 +3,7 @@
 ## Command line 
 * [Codecademy Command line](https://www.codecademy.com/learn/learn-the-command-line)
 * [Learn Enough Command Line](https://www.learnenough.com/command-line-tutorial) you can read the book online for free
+* [How to get Better at Bash](https://news.ycombinator.com/item?id=14634964)
 
 ## General
 * [Safari Books](https://www.safaribooksonline.com/) thousands of books and training videos
