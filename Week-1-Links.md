@@ -14,7 +14,7 @@
 
 + [2015 Metro survey](http://thesource.metro.net/2015/08/05/results-of-metros-latest-customer-survey/)
 
-+ [various Metro reports](https://www.metro.net/news/research/ (data center)
++ [various Metro reports](https://www.metro.net/news/research/data-center/)
 
 + [article about increasing ridership](http://humantransit.org/2015/07/mega-)
 explainer-the-ridership-recipe.html)
