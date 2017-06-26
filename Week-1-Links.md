@@ -16,8 +16,7 @@
 
 + [various Metro reports](https://www.metro.net/news/research/data-center/)
 
-+ [article about increasing ridership](http://humantransit.org/2015/07/mega-)
-explainer-the-ridership-recipe.html)
++ [article about increasing ridership](http://humantransit.org/2015/07/mega-explainer-the-ridership-recipe.html)
 
 
 ## [Intro to Git workflows for group projects](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
