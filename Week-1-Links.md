@@ -1,5 +1,7 @@
 # Week 1 Links
 
+---
+
 ## [Group Project](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
 
 + [article about dropping ridership](http://www.latimes.com/local/lanow/la-me-ln-bus-ridership-study-20170518-story.html)
@@ -18,6 +20,7 @@
 
 + [article about increasing ridership](http://humantransit.org/2015/07/mega-explainer-the-ridership-recipe.html)
 
+---
 
 ## [Intro to Git workflows for group projects](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
 
@@ -33,6 +36,7 @@
 
 + [github pull request](https://help.github.com/articles/merging-a-pull-request/)
 
+---
 
 ## [Intro to Web Applications](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
 
@@ -66,6 +70,8 @@
 + http://expressjs.com
 
 + https://hapijs.com
+
+---
 
 ## [Intro to Project Management Tools](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
 
