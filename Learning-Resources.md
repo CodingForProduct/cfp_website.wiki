@@ -16,6 +16,7 @@
 * [Codecademy Git](https://www.codecademy.com/learn/learn-git)
 * [Learn Enough Git](https://www.learnenough.com/git-tutorial) you can read the book online for free
 * [Try Git](https://try.github.io/levels/1/challenges/1) online interactive tutorial
+* [Code School Git](https://www.codeschool.com/learn/git)
 
 ## HTML & CSS
 * [Codecademy HTML & CSS](https://www.codecademy.com/learn/learn-html-css)
