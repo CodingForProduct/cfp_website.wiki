@@ -37,6 +37,7 @@
 
 ## Ruby
 * [Codecademy Ruby](https://www.codecademy.com/learn/ruby)
+* [Code School Ruby](https://www.codeschool.com/courses/try-ruby)
 
 ---
 
