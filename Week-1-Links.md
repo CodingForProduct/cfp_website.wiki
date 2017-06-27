@@ -1,7 +1,5 @@
 # [Week 1 Slides](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
-## Links
-
----
+# Links from all the slides are accumulated below
 
 ## [Group Project](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
 
