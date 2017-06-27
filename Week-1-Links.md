@@ -31,7 +31,7 @@
 
 + [rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
 
-+ [squasing](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History)
++ [squashing](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History)
 
 + [github pull request](https://help.github.com/articles/about-pull-requests/)
 
