@@ -42,3 +42,4 @@ on OSX, and from the terminal use:
   }
 }
 ```
+https://gist.github.com/alice-em/7eab7f54b6678373f80c788eee50d646
