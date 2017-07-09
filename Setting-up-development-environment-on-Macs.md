@@ -43,7 +43,7 @@ $ brew install node
 ```
 
 ### Install [Yarn](https://yarnpkg.com/en/)
-- Package manager for Node. Easier to user alternative to npm.
+- Package manager for Node. Easier to use alternative to npm.
 
 ```
 $ npm install -g yarn
