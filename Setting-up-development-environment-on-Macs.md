@@ -12,6 +12,11 @@ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/maste
 ```
 $ brew install git
 ```
+## Optional: Install desktop apps for Git.
+Instead of using a command line for Git, you can use a desktop app.
+
+- [Github Desktop](https://desktop.github.com/)
+- [Git Kraken](https://www.gitkraken.com/)
 
 ## Install a code editor. 
 - [Atom](https://atom.io)
@@ -24,6 +29,10 @@ $ brew install git
 ```
 $ brew install postgres
 ```
+
+## Optional: Install desktop apps to access databases.
+- [Postico](https://eggerapps.at/postico/) - desktop app for Postgres
+- [sqlectron](https://sqlectron.github.io/) - desktop app for Postgres, MySql, Sqlite
 
 ## Javascript development
 
